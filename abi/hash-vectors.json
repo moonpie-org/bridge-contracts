@@ -1,0 +1,39 @@
+{
+  "scope": "Static cross-language local fixtures only; dummy Bridge/sender/recipient addresses, no deployment or activation.",
+  "abiVersion": "moonpie-v3",
+  "route": {
+    "routeId": "0x09bf98564d602ad6bca05d2da4577e0393de583cb899f37d873415d0052eeca7",
+    "routeVersion": 3,
+    "sourceChainId": "84532",
+    "sourceBridge": "0x1111111111111111111111111111111111111111",
+    "sourceToken": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+    "sourceAssist": "0x10ad974526D621667dBaE33E6Fc92Bf711f98054",
+    "destinationChainId": "42421",
+    "destinationBridge": "0x2222222222222222222222222222222222222222",
+    "destinationToken": "0xc33741fddEBeA854d265db6F9707900Efb0211a2",
+    "destinationAssist": "0xFF91925108094cC5165A41e5b56E3F474a8071eA",
+    "tokenDecimals": 6,
+    "moonPieFeeBps": "100",
+    "assistFeeSend": "0",
+    "assistFeeFulfill": "0"
+  },
+  "sender": "0x3333333333333333333333333333333333333333",
+  "intent": {
+    "routeId": "0x09bf98564d602ad6bca05d2da4577e0393de583cb899f37d873415d0052eeca7",
+    "routeVersion": 3,
+    "amount": "1000000",
+    "recipient": "0x4444444444444444444444444444444444444444",
+    "maxMoonPieFee": "10000",
+    "minSourceNet": "990000",
+    "minDestinationReceive": "990000",
+    "submissionDeadline": "1700000000",
+    "nonce": "7"
+  },
+  "assistIndex": "9",
+  "assistNonce": "123",
+  "routeHash": "0x4232ce18a4dd2cf7ef8f37929ade24fad4f9705dfe0b1b0c033cea26c928ec2c",
+  "intentHash": "0x90039d6c4c373447d83743cacd3a629f898dcd1141eeca7d8c14c1b5311000b8",
+  "requestId": "0xe33ecd3ad9d5515715a8db078b78f45ef6b23bbff03257bdf71efb101ef6185d",
+  "sourceRequestReplayKey": "0x8468058be288971dd2e6b468d5e23a0de1675d4d6d512fef627cdacde7d110ba",
+  "protocolReplayKey": "0x093585be595f647ab31f46a31b6908f1ce14aa8ac6767ac930a06b31ed0389f3"
+}

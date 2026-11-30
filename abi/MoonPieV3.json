@@ -1,0 +1,1070 @@
+{
+  "contractName": "MoonPieV3",
+  "abiVersion": "moonpie-v3",
+  "compilerVersion": "0.8.22+commit.4fc1097e",
+  "abi": [
+    {
+      "type": "constructor",
+      "inputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "RELAYER_ADDRESS",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "TREASURY_ADDRESS",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "bridgeWithLimits",
+      "inputs": [
+        {
+          "name": "intent",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.BridgeIntent",
+          "components": [
+            {
+              "name": "routeId",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeVersion",
+              "type": "uint32",
+              "internalType": "uint32"
+            },
+            {
+              "name": "amount",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "recipient",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "maxMoonPieFee",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "minSourceNet",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "minDestinationReceive",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "submissionDeadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "requestId",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "stateMutability": "payable"
+    },
+    {
+      "type": "function",
+      "name": "calculateMoonPieFee",
+      "inputs": [
+        {
+          "name": "amount",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "completeBridgeWithCommitment",
+      "inputs": [
+        {
+          "name": "source",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.SourceCommitment",
+          "components": [
+            {
+              "name": "sourceChainId",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceBridge",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "requestId",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "intentHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "sender",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "intent",
+              "type": "tuple",
+              "internalType": "struct IMoonPieV3.BridgeIntent",
+              "components": [
+                {
+                  "name": "routeId",
+                  "type": "bytes32",
+                  "internalType": "bytes32"
+                },
+                {
+                  "name": "routeVersion",
+                  "type": "uint32",
+                  "internalType": "uint32"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "recipient",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "maxMoonPieFee",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "minSourceNet",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "minDestinationReceive",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "submissionDeadline",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "nonce",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "sourceFee",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceNet",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistIndex",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistNonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceBlockNumber",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceBlockHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "sourceTxHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "sourceLogIndex",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "fulfillment",
+          "type": "tuple",
+          "internalType": "struct IBridgeAssistV3.FulfillTx",
+          "components": [
+            {
+              "name": "amount",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "fromUser",
+              "type": "string",
+              "internalType": "string"
+            },
+            {
+              "name": "toUser",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "fromChain",
+              "type": "string",
+              "internalType": "string"
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        },
+        {
+          "name": "signatures",
+          "type": "bytes[]",
+          "internalType": "bytes[]"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "actualReceived",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "completedProtocolTransfers",
+      "inputs": [
+        {
+          "name": "",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "bool",
+          "internalType": "bool"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "completedSourceRequests",
+      "inputs": [
+        {
+          "name": "",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "bool",
+          "internalType": "bool"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "getRoute",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.RouteConfig",
+          "components": [
+            {
+              "name": "routeId",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeVersion",
+              "type": "uint32",
+              "internalType": "uint32"
+            },
+            {
+              "name": "sourceChainId",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceBridge",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sourceToken",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sourceAssist",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationChainId",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "destinationBridge",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationToken",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationAssist",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "tokenDecimals",
+              "type": "uint8",
+              "internalType": "uint8"
+            },
+            {
+              "name": "moonPieFeeBps",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistFeeSend",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistFeeFulfill",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "getSourceRequest",
+      "inputs": [
+        {
+          "name": "requestId",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.SourceRecord",
+          "components": [
+            {
+              "name": "exists",
+              "type": "bool",
+              "internalType": "bool"
+            },
+            {
+              "name": "sender",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "intent",
+              "type": "tuple",
+              "internalType": "struct IMoonPieV3.BridgeIntent",
+              "components": [
+                {
+                  "name": "routeId",
+                  "type": "bytes32",
+                  "internalType": "bytes32"
+                },
+                {
+                  "name": "routeVersion",
+                  "type": "uint32",
+                  "internalType": "uint32"
+                },
+                {
+                  "name": "amount",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "recipient",
+                  "type": "address",
+                  "internalType": "address"
+                },
+                {
+                  "name": "maxMoonPieFee",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "minSourceNet",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "minDestinationReceive",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "submissionDeadline",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                },
+                {
+                  "name": "nonce",
+                  "type": "uint256",
+                  "internalType": "uint256"
+                }
+              ]
+            },
+            {
+              "name": "intentHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeHash",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "sourceFee",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceNet",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistIndex",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistNonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "hashIntent",
+      "inputs": [
+        {
+          "name": "intent",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.BridgeIntent",
+          "components": [
+            {
+              "name": "routeId",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeVersion",
+              "type": "uint32",
+              "internalType": "uint32"
+            },
+            {
+              "name": "amount",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "recipient",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "maxMoonPieFee",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "minSourceNet",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "minDestinationReceive",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "submissionDeadline",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "nonce",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "stateMutability": "pure"
+    },
+    {
+      "type": "function",
+      "name": "initialize",
+      "inputs": [
+        {
+          "name": "bridgeOwner",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "relayer",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "treasury",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "config",
+          "type": "tuple",
+          "internalType": "struct IMoonPieV3.RouteConfig",
+          "components": [
+            {
+              "name": "routeId",
+              "type": "bytes32",
+              "internalType": "bytes32"
+            },
+            {
+              "name": "routeVersion",
+              "type": "uint32",
+              "internalType": "uint32"
+            },
+            {
+              "name": "sourceChainId",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "sourceBridge",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sourceToken",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "sourceAssist",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationChainId",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "destinationBridge",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationToken",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "destinationAssist",
+              "type": "address",
+              "internalType": "address"
+            },
+            {
+              "name": "tokenDecimals",
+              "type": "uint8",
+              "internalType": "uint8"
+            },
+            {
+              "name": "moonPieFeeBps",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistFeeSend",
+              "type": "uint256",
+              "internalType": "uint256"
+            },
+            {
+              "name": "assistFeeFulfill",
+              "type": "uint256",
+              "internalType": "uint256"
+            }
+          ]
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "nonces",
+      "inputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "owner",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "renounceOwnership",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "routeHash",
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "transferOwnership",
+      "inputs": [
+        {
+          "name": "newOwner",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "event",
+      "name": "BridgeCompletedV3",
+      "inputs": [
+        {
+          "name": "requestId",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "routeHash",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "recipient",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "token",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "actualReceived",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "sourceRequestReplayKey",
+          "type": "bytes32",
+          "indexed": false,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "protocolReplayKey",
+          "type": "bytes32",
+          "indexed": false,
+          "internalType": "bytes32"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "BridgeInitiatedV3",
+      "inputs": [
+        {
+          "name": "requestId",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "routeHash",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "sender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "recipient",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "sourceFee",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "sourceNet",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "routeVersion",
+          "type": "uint32",
+          "indexed": false,
+          "internalType": "uint32"
+        },
+        {
+          "name": "senderNonce",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "assistIndex",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "assistNonce",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "intentHash",
+          "type": "bytes32",
+          "indexed": false,
+          "internalType": "bytes32"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Initialized",
+      "inputs": [
+        {
+          "name": "version",
+          "type": "uint64",
+          "indexed": false,
+          "internalType": "uint64"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "OwnershipTransferred",
+      "inputs": [
+        {
+          "name": "previousOwner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "newOwner",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "error",
+      "name": "AlreadyCompleted",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "DeadlineExpired",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "FeeLimitExceeded",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InsufficientDestinationCredit",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidCommitment",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidConfiguration",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidInitialization",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidIntent",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "InvalidProtocolTransaction",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "NonceMismatch",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "NotInitializing",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "OnlyRelayerAllowed",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "OwnableInvalidOwner",
+      "inputs": [
+        {
+          "name": "owner",
+          "type": "address",
+          "internalType": "address"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "OwnableUnauthorizedAccount",
+      "inputs": [
+        {
+          "name": "account",
+          "type": "address",
+          "internalType": "address"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "ReentrancyGuardReentrantCall",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "SafeERC20FailedOperation",
+      "inputs": [
+        {
+          "name": "token",
+          "type": "address",
+          "internalType": "address"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "SourceNetTooLow",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "StringsInsufficientHexLength",
+      "inputs": [
+        {
+          "name": "value",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "length",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "UnexpectedTokenCredit",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "UnsupportedAssist",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "WrongDomain",
+      "inputs": []
+    }
+  ]
+}
